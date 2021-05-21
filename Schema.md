@@ -29,6 +29,9 @@
 
 ## BagelShops 
 
+
+## Bagels
+
 | ColumnName  | DataType  | Details               |
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
@@ -37,6 +40,3 @@
 | description | string    |                       |
 | createdAt   | timestamp |                       |
 | createdAt   | timestamp |                       |
-
-
-## Bagels
