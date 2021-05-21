@@ -15,17 +15,17 @@
 
 ## Checkins
 
-| ColumnName | DataType     | Details               |
-| ---------- | ------------ | --------------------- |
-| id         | integer      | not null, primary key |
-| userId     | integer      | foreign key           |
-| shopId     | integer      | foreign key           |
-| bagelId    | integer      | foreign key           |
-| review     | text         |                       |
-| rating     | integer      |                       |
-| image      | string       |                       |
-| createdAt  | timestamp    |                       |
-| updatedAt  | timestamp    |                       |
+| ColumnName | DataType  | Details               |
+| ---------- | --------- | --------------------- |
+| id         | integer   | not null, primary key |
+| userId     | integer   | foreign key           |
+| shopId     | integer   | foreign key           |
+| bagelId    | integer   | foreign key           |
+| review     | text      | not null              |
+| rating     | integer   | not null              |
+| image      | string    | not null              |
+| createdAt  | timestamp |                       |
+| updatedAt  | timestamp |                       |
 
 ## BagelShops 
 
