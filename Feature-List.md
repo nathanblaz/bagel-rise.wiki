@@ -1,6 +1,6 @@
 ## MVP
 
-- Checkins
+- Checkins / Reviews CRUD
 - Review feed
 - User Profile
 
