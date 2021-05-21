@@ -1,4 +1,4 @@
-![Schema](img src="https://i.ibb.co/C0GZ3Gr/Bagel-Rise.png)
+![Schema](https://i.ibb.co/C0GZ3Gr/Bagel-Rise.png)
 
 ## Users
 
