@@ -32,10 +32,10 @@
 | ColumnName  | DataType  | Details               |
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
-| name        | string    |                       |
+| name        | string    | not null              |
 | address     | string    |                       |
-| city        | string    |                       |
-| state       | string    |                       |
+| city        | string    | not null              |
+| state       | string    | not null              |
 | zipcode     | int       |                       |
 | phone       | string    |                       |
 | information | text      |                       |
@@ -47,7 +47,7 @@
 | ColumnName  | DataType  | Details               |
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
-| bagelType   | string    |                       |
+| bagelType   | string    | not null              |
 | shopId      | integer   | foreign key           |
 | description | string    |                       |
 | createdAt   | timestamp |                       |
