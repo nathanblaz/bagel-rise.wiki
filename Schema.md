@@ -2,6 +2,6 @@
 
 ## Checkins
 
-## BagelShops
+## BagelShops 
 
 ## Bagels
