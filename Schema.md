@@ -1,3 +1,5 @@
+## Diagram
+
 ![Schema](https://i.ibb.co/C0GZ3Gr/Bagel-Rise.png)
 
 ## Users
