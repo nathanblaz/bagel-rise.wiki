@@ -15,7 +15,7 @@
 
 ## Checkins
 
-| ColumnName | DataTyoe     | Details               |
+| ColumnName | DataType     | Details               |
 | ---------- | ------------ | --------------------- |
 | id         | integer      | not null, primary key |
 | userId     | integer      | foreign key           |
