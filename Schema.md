@@ -23,7 +23,7 @@
 | bagelId    | integer      | foreign key           |
 | review     | text         |                       |
 | rating     | integer      |                       |
-| image      | varcharacter |                       |
+| image      | string       |                       |
 | createdAt  | timestamp    |                       |
 | updatedAt  | timestamp    |                       |
 
