@@ -15,6 +15,18 @@
 
 ## Checkins
 
+| ColumnName | DataTyoe     | Details               |
+| ---------- | ------------ | --------------------- |
+| id         | integer      | not null, primary key |
+| userId     | integer      | foreign key           |
+| shopId     | integer      | foreign key           |
+| bagelId    | integer      | foreign key           |
+| review     | text         |                       |
+| rating     | integer      |                       |
+| image      | varcharacter |                       |
+| createdAt  | timestamp    |                       |
+| updatedAt  | timestamp    |                       |
+
 ## BagelShops 
 
 ## Bagels
