@@ -29,6 +29,18 @@
 
 ## BagelShops 
 
+| ColumnName  | DataType  | Details               |
+| ----------- | --------- | --------------------- |
+| id          | integer   | not null, primary key |
+| name        | string    |                       |
+| address     | string    |                       |
+| city        | string    |                       |
+| state       | string    |                       |
+| zipcode     | int       |                       |
+| phone       | string    |                       |
+| information | text      |                       |
+| createdAt   | timestamp |                       |
+| updatedAt   | timestamp |                       |
 
 ## Bagels
 
