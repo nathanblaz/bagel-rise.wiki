@@ -29,6 +29,14 @@
 
 ## BagelShops 
 
+| ColumnName  | DataType  | Details               |
+| ----------- | --------- | --------------------- |
+| id          | integer   | not null, primary key |
+| bagelType   | string    |                       |
+| shopId      | integer   | foreign key           |
+| description | string    |                       |
+| createdAt   | timestamp |                       |
+| createdAt   | timestamp |                       |
 
 
 ## Bagels
