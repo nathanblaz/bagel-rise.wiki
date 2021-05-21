@@ -2,7 +2,9 @@
 
 ![Schema](https://i.ibb.co/C0GZ3Gr/Bagel-Rise.png)
 
-## Users
+## Tables
+
+### Users
 
 | ColumnName     | DataType      | Details                   |
 | -------------- | ------------- | ------------------------- |
@@ -15,7 +17,7 @@
 | createdAt      | timestamp     | not null                  |
 | updatedAt      | timestamp     | not null                  |
 
-## Checkins
+### Checkins
 
 | ColumnName | DataType  | Details               |
 | ---------- | --------- | --------------------- |
@@ -29,7 +31,7 @@
 | createdAt  | timestamp |                       |
 | updatedAt  | timestamp |                       |
 
-## BagelShops 
+### BagelShops 
 
 | ColumnName  | DataType  | Details               |
 | ----------- | --------- | --------------------- |
@@ -44,7 +46,7 @@
 | createdAt   | timestamp |                       |
 | updatedAt   | timestamp |                       |
 
-## Bagels
+### Bagels
 
 | ColumnName  | DataType  | Details               |
 | ----------- | --------- | --------------------- |
