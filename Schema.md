@@ -23,11 +23,20 @@
 | ---------- | --------- | --------------------- |
 | id         | integer   | not null, primary key |
 | userId     | integer   | foreign key           |
-| shopId     | integer   | foreign key           |
-| bagelId    | integer   | foreign key           |
+| listId     | integer   | foreign key           |
 | review     | text      | not null              |
 | rating     | integer   | not null              |
 | image      | string    | not null              |
+| createdAt  | timestamp |                       |
+| updatedAt  | timestamp |                       |
+
+### BagelLists
+
+| ColumnName | DataType  | Details               |
+| ---------- | --------- | --------------------- |
+| id         | integer   | not null, primary key |
+| shopId     | integer   | foreign key           |
+| bagelId    | integer   | foreign key           |
 | createdAt  | timestamp |                       |
 | updatedAt  | timestamp |                       |
 
@@ -52,7 +61,5 @@
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
 | bagelType   | string    | not null              |
-| shopId      | integer   | foreign key           |
-| description | string    |                       |
 | createdAt   | timestamp |                       |
 | createdAt   | timestamp |                       |
