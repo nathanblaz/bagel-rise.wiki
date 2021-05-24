@@ -13,7 +13,7 @@
 | Email          | string        | unique, not null, indexed |
 | Bio            | text          |                           |
 | HashedPassword | string.binary | not null                  |
-| Avatar         | string        |                           |
+| Avatar         | text          |                           |
 | createdAt      | timestamp     | not null                  |
 | updatedAt      | timestamp     | not null                  |
 
