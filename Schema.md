@@ -9,7 +9,7 @@
 | ColumnName     | DataType      | Details                   |
 | -------------- | ------------- | ------------------------- |
 | id             | integer       | not null, primary key     |
-| Name           | string        | not null                  |
+| Username       | string        | not null                  |
 | Email          | string        | unique, not null, indexed |
 | Bio            | text          |                           |
 | HashedPassword | string.binary | not null                  |
