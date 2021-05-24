@@ -26,7 +26,7 @@
 | listId     | integer   | foreign key           |
 | review     | text      | not null              |
 | rating     | integer   | not null              |
-| image      | string    | not null              |
+| image      | text      | not null              |
 | createdAt  | timestamp |                       |
 | updatedAt  | timestamp |                       |
 
