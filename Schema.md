@@ -49,7 +49,7 @@
 | address     | string    |                       |
 | city        | string    | not null              |
 | state       | string    | not null              |
-| zipcode     | int       |                       |
+| zipcode     | string    |                       |
 | phone       | string    |                       |
 | information | text      |                       |
 | createdAt   | timestamp |                       |
