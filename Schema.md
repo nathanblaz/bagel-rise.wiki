@@ -1,6 +1,6 @@
 ## Diagram
 
-![Schema](https://i.ibb.co/vLRZFfw/bagel-rising-schema-v2.png)
+![Schema](https://i.ibb.co/GcWvLfy/bagel-rising-schema-v3.png)
 
 ## Tables
 
