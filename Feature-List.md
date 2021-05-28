@@ -1,7 +1,7 @@
 ## MVP
 
 - Checkins
-- Review CRUD
+- Bagel Shops CRUD
 - Review feed
 - User Profile
 
