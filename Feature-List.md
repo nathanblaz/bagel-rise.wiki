@@ -1,11 +1,9 @@
 ## MVP
 
-- Checkins CRUD
+- User Log In / Log Out / Signup / Authentication
 - Bagel Shops CRUD
 - Review feed
-- User Profile
 
 ## Bonus
 
-- Wishlist
-- Friendships
+- User Profile
